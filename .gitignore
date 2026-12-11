@@ -1,0 +1,14 @@
+.env
+*.pem
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+node_modules/
+dist/
+backend/uploads/
+ml/datasets/raw/
+*.sqlite
+.DS_Store
+.idea/
+.vscode/
